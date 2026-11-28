@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://keroloskaram-fa.github.io/sitemap.xml
